@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Single snap point repro",
+    "slug": "expo-ui-single-snap-point-repro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "bundleIdentifier": "com.example.singlesnappoint" },
+    "android": { "package": "com.example.singlesnappoint" }
+  }
+}
